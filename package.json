@@ -16,7 +16,7 @@
   },
   "devDependencies": {
     "@cap-js/sqlite": "^2.0.2",
-    "@sap/cds-dk": "^9.3.1",
+    "@sap/cds-dk": "^9.3.2",
     "cds-plugin-ui5": "^0.13.0"
   },
   "scripts": {
